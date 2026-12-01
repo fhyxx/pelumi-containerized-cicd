@@ -187,11 +187,3 @@ Review AWS Billing and Cost Management after testing.
 
 See the [implementation evidence gallery](evidence/README.md) for the CI workflow, automated tests, registry images, OIDC configuration, and deployment verification screenshots to capture.
 
-## Repository
-
-[Source code on GitHub](https://github.com/fhyxx/pelumi-containerized-cicd)
-
-## Author
-
-**Pelumi Oke**  
-Cloud Engineering | AWS Solutions Architecture | DevOps and Automation
